@@ -1,0 +1,54 @@
+## Build results and SDK artifacts
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+*.nupkg
+*.snupkg
+*.dll
+*.exe
+*.pdb
+*.cache
+*.xml
+*.json.user
+
+## Visual Studio user-specific & cache files
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.DotSettings.user
+
+## Rider / VS Code / other IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+## Windows & OS metadata
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+## Test & coverage artifacts
+[Tt]est[Rr]esults/
+[Bb]enchmarkDotNet.Artifacts/
+coverage*.xml
+*.coverage
+*.coveragexml
+
+## Local secrets & environment files (if added later)
+*.env
+*.env.*
+!*.env.example
+appsettings.Local.json
+appsettings.Development.json
+secrets.json
+
+## NuGet / Roslyn / Designer temporary files
+project.assets.json
+project.lock.json
+*.tmp
